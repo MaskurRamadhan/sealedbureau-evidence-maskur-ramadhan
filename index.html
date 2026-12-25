@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SealedBureau outside user test evidence - maskur ramadhan</title>
+<style>body{font-family:system-ui,sans-serif;max-width:1000px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1c1917}img{width:100%;border:1px solid #d6d3d1;margin:12px 0 32px}code{word-break:break-all}</style></head>
+<body>
+<h1>SealedBureau outside user test evidence</h1>
+<p>Outside tester: <strong>maskur ramadhan</strong>. Test date: 25 December 2026, Asia/Jakarta.</p>
+<p>Live no-wallet test: cloud browser desktop 1920x959, 13:34-13:36 WIB. Slider 10,000 DECLINED, repay 20,000 APPROVED. Proof Room 12 of 12 receipts matched at block 150488128, verify again still 12 of 12 at block 150488206. Lender unconnected status was no wallet connected and Seal and request decision was disabled.</p>
+<p>Credit check on Maskur phone wallet 0x4049...CAca, registered lender, borrower demo 0xd39Eb075024E8eb6a16F81F1145E9FBB2DD7e338, amount 1000, completed in 0:57 shown by the app. Decision #3, verdict Approved, Band C (3), awaiting disbursement, not disbursed. Transaction <code>0x416e08121ac30f59005bdc74166bd777d85c80b875c5361076f9e39b01b94c8a</code>, block 150500761, receipt status success, gas used 862802. No mint, no disbursement.</p>
+<p>Main finding: live demo Documentation and code link pointed to github.com/maskurmas/sealed-bureau and returned 404. Correct repo andiPangeranm142/sealed-bureau returned 200 at commit f441704c1be0336d14284024ebcc642094e3d2a6, and frontend code at that commit already used the correct owner, so the live deployment lagged the repo.</p>
+<h2>Phone credit check frame</h2>
+<p>Frame extracted from Maskur phone screen recording at 15:10 WIB, Decision #3 Approved Band C (3).</p>
+<img src="sealedbureau-hp-decision3-approved-bandc.png" alt="Decision 3 approved Band C on phone">
+<h2>Local copy screenshots</h2>
+<p>Original PNG screenshots from a local copy of repo commit f441704, headless Chromium 1920x959, 14:54-14:56 WIB. Proof RPC transport was bridged through Node because headless VM egress failed tunnel. These are local copy screenshots, not live demo screenshots.</p>
+<img src="sealedbureau-local-hero-declined.png" alt="Hero declined local copy">
+<img src="sealedbureau-local-repay-approved.png" alt="Repay approved local copy">
+<img src="sealedbureau-local-menu.png" alt="Menu local copy">
+<img src="sealedbureau-local-proof-12of12.png" alt="Proof Room 12 of 12 local copy">
+<img src="sealedbureau-local-lender-unconnected.png" alt="Lender unconnected local copy">
+</body></html>
